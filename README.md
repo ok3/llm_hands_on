@@ -34,3 +34,10 @@
 ## 임시 강의 링크
 - https://grants-senate-cfr-primarily.trycloudflare.com/
 - https://survey-showing-recipes-mesh.trycloudflare.com
+
+## 실행 방법
+
+```shell
+conda activate env_aias_test
+jupyter lab
+```
